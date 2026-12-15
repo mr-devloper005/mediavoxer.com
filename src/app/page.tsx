@@ -676,9 +676,6 @@ function EditorialHome({
                       <span className="rounded-full bg-gradient-to-r from-blue-500 to-indigo-500 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.2em] text-white">
                         Release Media
                       </span>
-                      <span className="text-sm font-medium text-slate-500">
-                        {lead.publishedAt ? new Date(lead.publishedAt).toLocaleDateString() : ''}
-                      </span>
                     </div>
                     <h3 className="font-sans text-3xl font-black leading-tight text-slate-900 mb-6 group-hover:text-blue-600 transition-colors">
                       {lead.title}
